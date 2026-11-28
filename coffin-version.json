@@ -1,6 +1,6 @@
 {
-  "version": 10,
-  "name": "1.0",
+  "version": 13,
+  "name": "1.3",
   "url": "https://www.mediafire.com/file/p1u18bwxzh9ilkj/coffin.apk/file",
-  "notes": "Build 10 - rilis MediaFire saat ini"
+  "notes": "Build 13 - cek update v9, fix dialog 497/497, gamepad v9, EN/ID, cegah sentuh"
 }
